@@ -1,0 +1,1 @@
+An animation file is an xml file that goes along with an image (of the same base name) to create an animation for the game.
