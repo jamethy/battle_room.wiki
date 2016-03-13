@@ -25,3 +25,5 @@ The tags (and sub tags) recognized by the parser include:
         * Attributes x,y: X and Y location of point relative to center (in meters)
   * NextAnimation: The animation to go to after this one is complete
     * Attribute name: Title of animation to go to (set to "null" of object should be destroyed)
+
+There is an example of this file in <https://github.com/jamethy/battle_room/blob/restart/example_files/state.xml>
